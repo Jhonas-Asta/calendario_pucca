@@ -1,0 +1,421 @@
+{
+  "title": "Un diciembre para recordar",
+  "recipient": "Helen",
+  "sender": "Jhonatan",
+  "startDate": "2026-12-01",
+  "timeZone": "America/La_Paz",
+  "reopenDays": true,
+  "photo": "assets/foto-reemplazo.svg",
+  "photoAlt": "Fotografía personal para compartir",
+  "letter": {
+    "greeting": "Hola, persona favorita:",
+    "paragraphs": [
+      "Este es un pequeño ejemplo para mostrar dónde va tu carta. Sustituye este texto por un recuerdo, una razón para sonreír o unas palabras que quieras guardar.",
+      "Cada día es una excusa para celebrar algo bonito. Ojalá este calendario te acompañe y te recuerde cuánto te quiero."
+    ],
+    "signature": "Con todo mi cariño"
+  },
+  "colors": {
+    "paper": "#fff5e9",
+    "ink": "#253b33",
+    "forest": "#1f6049",
+    "red": "#bd3b33",
+    "gold": "#e1a72d",
+    "blush": "#f2c7bb"
+  },
+  "days": [
+    {
+      "day": 1,
+      "type": "game",
+      "title": "Reto de la sonrisa",
+      "content": "Empezamos con una elección sencilla. Escoge cómo quieres recibir este mimo.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Qué te regalo primero?",
+        "choices": [
+          "Un cumplido bonito",
+          "Un abrazo largo",
+          "Una risa compartida"
+        ],
+        "responses": [
+          "Admiro mucho la luz que pones en mis días. 💛",
+          "Vale por un abrazo largo, de esos que dicen todo. 🤍",
+          "Entonces queda pendiente una risa juntitos. ✨"
+        ]
+      }
+    },
+    {
+      "day": 2,
+      "type": "memory",
+      "title": "Un rincón para recordar",
+      "content": "Este espacio es para volver a un momento que te guste.",
+      "interaction": {
+        "kind": "reveal",
+        "prompt": "Piensa en un lugar que se sienta especial cuando estamos juntos.",
+        "button": "Abrir el recuerdo",
+        "reveal": "Ese lugar merece otra visita contigo. Tú eliges cuándo y dónde. 🕯️"
+      }
+    },
+    {
+      "day": 3,
+      "type": "ticket",
+      "title": "Vale por un abrazo",
+      "content": "Un vale pequeñito para usar cuando te haga falta.",
+      "interaction": {
+        "kind": "ticket",
+        "prompt": "Canjeable por un abrazo cálido, sin apuro y con cariño.",
+        "button": "Guardar mi vale",
+        "confirmation": "Vale guardado 💌 Puedes pedírmelo cuando quieras."
+      }
+    },
+    {
+      "day": 4,
+      "type": "game",
+      "title": "Elige nuestra cita",
+      "content": "Tú decides el plan de una cita tranquila.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Qué plan te apetece más?",
+        "choices": [
+          "Peli y mantita",
+          "Paseo al atardecer",
+          "Algo rico para compartir"
+        ],
+        "responses": [
+          "Queda elegida una peli y una mantita para los dos. 🍿",
+          "Reservo un paseo bonito para nosotros. 🌙",
+          "Tú eliges el antojo y yo pongo el cariño. 🍓"
+        ]
+      }
+    },
+    {
+      "day": 5,
+      "type": "memory",
+      "title": "Algo que admiro de ti",
+      "content": "Hay detalles tuyos que hacen más bonitos mis días.",
+      "interaction": {
+        "kind": "reveal",
+        "prompt": "¿Lista para descubrir uno?",
+        "button": "Descubrirlo",
+        "reveal": "Admiro la forma en que haces especial hasta un día sencillo. ✨"
+      }
+    },
+    {
+      "day": 6,
+      "type": "event",
+      "title": "Pausa de chocolate",
+      "content": "Hagamos una pausa dulce cuando nos venga bien.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "Elige el sabor de nuestra pausa:",
+        "choices": [
+          "Chocolate caliente",
+          "Un postrecito",
+          "Café y charla"
+        ],
+        "responses": [
+          "Yo preparo el chocolate; tú eliges la taza. ☕",
+          "Queda pactado un postre para compartir. 🍰",
+          "Una charla contigo ya es un plan bonito. 🤎"
+        ]
+      }
+    },
+    {
+      "day": 7,
+      "type": "game",
+      "title": "Pregunta de invierno",
+      "content": "Una pregunta sin respuestas incorrectas.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Qué hace más acogedora una tarde fría?",
+        "choices": [
+          "Una cobija",
+          "Una bebida calentita",
+          "Tu compañía"
+        ],
+        "responses": [
+          "Cobija lista para una tarde juntos. 🧣",
+          "Yo preparo algo calentito para ti. ☕",
+          "Esa también es mi respuesta favorita. ❤️"
+        ]
+      }
+    },
+    {
+      "day": 8,
+      "type": "ticket",
+      "title": "Vale por noche de película",
+      "content": "Una noche para elegir película, comida y manta.",
+      "interaction": {
+        "kind": "ticket",
+        "prompt": "Tú eliges la película. Yo preparo el resto y prometo no mirar el teléfono.",
+        "button": "Guardar mi vale",
+        "confirmation": "Vale de película guardado 🎬 Tú pones la fecha."
+      }
+    },
+    {
+      "day": 9,
+      "type": "memory",
+      "title": "Una canción nuestra",
+      "content": "La música también guarda momentos.",
+      "interaction": {
+        "kind": "reveal",
+        "prompt": "Piensa en una canción que te gustaría escuchar conmigo.",
+        "button": "Abrir la sorpresa",
+        "reveal": "Cuando quieras, armamos una mini lista y la escuchamos juntitos. 🎶"
+      }
+    },
+    {
+      "day": 10,
+      "type": "game",
+      "title": "Adivina el plan",
+      "content": "Elige una opción y descubre tu premio.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Qué plan secreto estaba pensando?",
+        "choices": [
+          "Una merienda",
+          "Un paseo corto",
+          "Un abrazo sorpresa"
+        ],
+        "responses": [
+          "¡Acertaste! Merienda para dos muy pronto. 🧁",
+          "¡Acertaste! Te invito a un paseo sin prisa. 🍂",
+          "¡Acertaste! Ven por tu abrazo cuando quieras. 🤗"
+        ]
+      }
+    },
+    {
+      "day": 11,
+      "type": "event",
+      "title": "Un minuto para nosotros",
+      "content": "Un pequeño momento compartido, aquí mismo.",
+      "interaction": {
+        "kind": "reveal",
+        "prompt": "Deja todo en pausa por unos segundos.",
+        "button": "Empezar nuestro minuto",
+        "reveal": "Respira profundo. Ojalá pudiera darte un abrazo ahora mismo. 🤍"
+      }
+    },
+    {
+      "day": 12,
+      "type": "ticket",
+      "title": "Vale por desayuno",
+      "content": "Una mañana hecha con cariño y a tu gusto.",
+      "interaction": {
+        "kind": "ticket",
+        "prompt": "Canjeable por un desayuno preparado por mí. Tú eliges el menú.",
+        "button": "Guardar mi vale",
+        "confirmation": "Vale de desayuno guardado 🥐 Dime qué día se te antoja."
+      }
+    },
+    {
+      "day": 13,
+      "type": "game",
+      "title": "Elige una palabra bonita",
+      "content": "Toca la frase que más te gustaría escuchar hoy.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Qué mensaje te regalo?",
+        "choices": [
+          "Estoy orgulloso de ti",
+          "Gracias por estar",
+          "Te quiero muchísimo"
+        ],
+        "responses": [
+          "Y lo digo de corazón: estoy orgulloso de ti. 🌟",
+          "Gracias a ti por compartir tu camino conmigo. 💛",
+          "Yo también te quiero muchísimo. ❤️"
+        ]
+      }
+    },
+    {
+      "day": 14,
+      "type": "memory",
+      "title": "Una risa para guardar",
+      "content": "Los momentos sencillos también se vuelven tesoros.",
+      "interaction": {
+        "kind": "reveal",
+        "prompt": "Recuerda una vez que nos reímos mucho.",
+        "button": "Guardar este recuerdo",
+        "reveal": "Ojalá nos esperen muchísimas risas más. La próxima la guardamos también. 😊"
+      }
+    },
+    {
+      "day": 15,
+      "type": "ticket",
+      "title": "Vale por elegir el postre",
+      "content": "Hoy la elección dulce queda completamente en tus manos.",
+      "interaction": {
+        "kind": "ticket",
+        "prompt": "Canjeable por tu postre favorito, compartido o solo para ti.",
+        "button": "Guardar mi vale",
+        "confirmation": "Vale dulce guardado 🍓 Tú eliges el postre."
+      }
+    },
+    {
+      "day": 16,
+      "type": "game",
+      "title": "Adivinanza con cariño",
+      "content": "Adivina qué palabra estoy pensando.",
+      "interaction": {
+        "kind": "quiz",
+        "prompt": "Tiene cuatro letras y me alegra cualquier día. ¿Cuál es?",
+        "choices": [
+          "Nieve",
+          "Risa",
+          "Amor"
+        ],
+        "answer": 2,
+        "success": "¡Sí! Esa palabra resume lo que siento por ti. ❤️",
+        "retry": "Casi 😊 Prueba con la palabra que empieza con A."
+      }
+    },
+    {
+      "day": 17,
+      "type": "event",
+      "title": "Tú eliges el plan",
+      "content": "Un plan de invierno hecho a tu manera.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Qué hacemos en nuestra próxima tarde libre?",
+        "choices": [
+          "Cocinar algo",
+          "Salir a explorar",
+          "Quedarnos en casa"
+        ],
+        "responses": [
+          "Trato hecho: cocinamos algo juntitos. 🍲",
+          "Trato hecho: elegimos un lugar nuevo. 🧭",
+          "Trato hecho: día casero y mucha comodidad. 🏡"
+        ]
+      }
+    },
+    {
+      "day": 18,
+      "type": "ticket",
+      "title": "Vale por una cita sorpresa",
+      "content": "Yo me encargo de pensar un plan bonito para los dos.",
+      "interaction": {
+        "kind": "ticket",
+        "prompt": "Canjeable por una cita organizada con cariño. Solo dime cuándo tienes tiempo.",
+        "button": "Guardar mi vale",
+        "confirmation": "Vale de cita guardado 💌 La sorpresa corre por mi cuenta."
+      }
+    },
+    {
+      "day": 19,
+      "type": "memory",
+      "title": "Una foto pendiente",
+      "content": "Hay momentos que merecen quedarse cerquita.",
+      "interaction": {
+        "kind": "reveal",
+        "prompt": "Elige una foto nuestra que te haga sonreír.",
+        "button": "Revelar mi idea",
+        "reveal": "La guardamos en un álbum y un día la miramos juntos, contando todo otra vez. 📷"
+      }
+    },
+    {
+      "day": 20,
+      "type": "game",
+      "title": "Elige tu mimo",
+      "content": "Hoy puedes elegir qué cariño te hace falta.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Qué vale quieres usar hoy?",
+        "choices": [
+          "Un abrazo",
+          "Un cumplido",
+          "Un ratito de escucha"
+        ],
+        "responses": [
+          "Abrazo concedido en cuanto me lo pidas. 🤗",
+          "Eres una persona muy especial para mí. 🌷",
+          "Aquí estoy para escucharte con calma. 🤍"
+        ]
+      }
+    },
+    {
+      "day": 21,
+      "type": "ticket",
+      "title": "Vale por masaje de hombros",
+      "content": "Un ratito para soltar el estrés y descansar.",
+      "interaction": {
+        "kind": "ticket",
+        "prompt": "Canjeable por diez minutos de masaje de hombros, cuando quieras.",
+        "button": "Guardar mi vale",
+        "confirmation": "Vale guardado 💆 Dime cuándo te gustaría canjearlo."
+      }
+    },
+    {
+      "day": 22,
+      "type": "event",
+      "title": "Nuestro pequeño brindis",
+      "content": "Celebremos algo bonito, aunque sea un día cualquiera.",
+      "interaction": {
+        "kind": "choice",
+        "prompt": "¿Con qué brindamos la próxima vez que nos veamos?",
+        "choices": [
+          "Chocolate",
+          "Jugo favorito",
+          "Una bebida especial"
+        ],
+        "responses": [
+          "Chocolate para celebrar lo mucho que te quiero. ☕",
+          "Yo llevo algo rico para brindar contigo. 🥂",
+          "Elegimos juntos y celebramos a nuestra manera. ✨"
+        ]
+      }
+    },
+    {
+      "day": 23,
+      "type": "ticket",
+      "title": "Vale por un paseo elegido por ti",
+      "content": "Tú eliges el lugar y yo voy feliz a tu lado.",
+      "interaction": {
+        "kind": "ticket",
+        "prompt": "Canjeable por un paseo sin prisa al lugar que tú quieras.",
+        "button": "Guardar mi vale",
+        "confirmation": "Vale de paseo guardado 🌲 Tú eliges el destino."
+      }
+    },
+    {
+      "day": 24,
+      "type": "memory",
+      "title": "El regalo más bonito",
+      "content": "Para cerrar diciembre con algo que quiero que recuerdes.",
+      "interaction": {
+        "kind": "reveal",
+        "prompt": "¿Lista para abrir mi último mensajito?",
+        "button": "Abrir el mensaje final",
+        "reveal": "Mi regalo favorito es compartir la vida contigo, un día bonito a la vez. Feliz Navidad, Helen. Te quiero muchísimo. 🎄❤️"
+      }
+    }
+  ],
+  "introMessage": "Preparé este pequeño viaje de invierno solo para ti. Ojalá cada sorpresa te regale una sonrisa y te recuerde cuánto te quiero.",
+  "calendarOrder": [
+    1,
+    9,
+    17,
+    5,
+    12,
+    21,
+    3,
+    24,
+    14,
+    7,
+    19,
+    2,
+    10,
+    16,
+    22,
+    6,
+    13,
+    4,
+    20,
+    8,
+    15,
+    11,
+    23,
+    18
+  ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff5e9">
+  <meta name="description" content="Un pequeño calendario de Adviento hecho con cariño.">
+  <title>Un diciembre para recordar</title>
+  <link rel="stylesheet" href="styles.css?v=20261207-boxes-reset-once">
+  <script src="app.js?v=20261207-boxes-reset-once" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="box-confetti-layer" id="box-confetti" aria-hidden="true"></div>
+  <header class="topbar"><a class="wordmark" id="wordmark" href="#inicio" aria-label="Ir al inicio">CASA <span>DE INVIERNO</span></a><span class="top-note">un detalle para compartir</span></header>
+  <div class="holiday-lights" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <main id="app" aria-live="polite">
+    <section class="screen active" id="inicio" aria-labelledby="welcome-title">
+      <div class="intro-copy"><p class="eyebrow">DICIEMBRE · EDICIÓN ESPECIAL</p><h1 id="welcome-title">Hay algo<br><em>para ti.</em></h1><p class="lead">Veinticuatro pequeños momentos, preparados con mucho cariño.</p></div>
+      <button class="gift-button" id="open-gift" aria-label="Abrir el regalo y comenzar"><span class="gift-spark spark-a" aria-hidden="true">✳</span><span class="gift-spark spark-b" aria-hidden="true">✦</span><span class="gift-spark spark-c" aria-hidden="true">♡</span><span class="gift-spark spark-d" aria-hidden="true">✧</span><span class="gift-box" aria-hidden="true"><span class="gift-lid"><i></i></span><span class="gift-ribbon"></span><span class="gift-bow">♡</span></span><span class="gift-shadow" aria-hidden="true"></span></button>
+      <button class="text-button" id="begin-link">Desatar el lazo <span aria-hidden="true">↗</span></button>
+      <p class="microcopy">Hecho para abrirse despacio</p>
+    </section>
+    <section class="screen memory-screen" id="recuerdo" aria-labelledby="memory-title" hidden>
+      <p class="eyebrow">UN RECUERDO PARA GUARDAR</p><h2 id="memory-title" class="visually-hidden">Una foto para ti</h2>
+      <div class="memory-stage" id="memory-stage"><span class="star-aura" aria-hidden="true"></span><span class="orbit-star" aria-hidden="true">✦</span><figure class="portrait"><img id="portrait-image" src="assets/foto-reemplazo.svg" alt="Ilustración temporal: reemplaza con una fotografía personal"><figcaption id="portrait-caption">UN LUGAR PARA VUESTRO RECUERDO</figcaption></figure><span class="orbit-spark" aria-hidden="true">✧</span><div class="letter-reveal" id="letter-reveal" aria-hidden="true"><span class="letter-seal" aria-hidden="true">♡</span><p class="eyebrow">UNA NOTA PARA TI</p><h2 id="letter-title"></h2><p class="letter-body" id="intro-message"></p><p class="letter-signature" id="letter-signature"></p><div class="letter-progress" aria-hidden="true"><span id="letter-progress"></span></div><p class="auto-note" id="auto-note">En un momento, tus sorpresas estarán listas.</p></div></div>
+      <p class="memory-caption" id="memory-caption">Un instante bonito, antes de abrir tus sorpresas.</p>
+      <div class="memory-actions"><button class="text-button" id="skip-photo">Saltar el efecto <span aria-hidden="true">→</span></button><button class="primary-button" id="to-gifts" hidden>Ir a mis regalos <span aria-hidden="true">→</span></button><button class="text-button" id="letter-pause" aria-pressed="false" hidden>Quedarme leyendo</button></div>
+    </section>
+    <section class="screen gifts-screen" id="regalos" aria-labelledby="gifts-title" hidden>
+      <p class="eyebrow">HECHOS CON CARIÑO · DEL 1 AL 24</p><h2 id="gifts-title">Pequeños regalos,<br><em>grandes sonrisas.</em></h2><p class="gifts-intro">Cada cajita guarda una sorpresa. Algunas ya te esperan; las otras se abrirán cuando llegue su día.</p>
+      <div class="gift-overview" id="gift-overview-grid" role="list" aria-label="Resumen de las cajitas de Adviento"></div>
+      <div class="gifts-actions"><button class="primary-button" id="to-calendar">Ver calendario <span aria-hidden="true">→</span></button><button class="text-button" id="read-letter">Leer la carta completa</button></div>
+    </section>
+    <section class="screen calendar-screen" id="calendario" aria-labelledby="calendar-title" hidden>
+      <div class="calendar-heading"><div><p class="eyebrow" id="calendar-kicker">CALENDARIO DE ADVIENTO</p><h2 id="calendar-title"></h2></div><div class="calendar-tools"><div class="countdown" id="countdown" aria-live="polite"></div><button class="album-tab-button" id="open-album"><span class="album-heart" aria-hidden="true">♥</span><span>Mi álbum de pegatinas</span><span class="album-count" id="album-count">0/24</span></button></div></div>
+      <div class="calendar-layout"><div class="dedication-ribbon" aria-label="Calendario dedicado a Helen, de parte de Jhonatan"><span class="ribbon-small">PARA</span><strong id="ribbon-recipient">Helen</strong><span class="ribbon-divider" aria-hidden="true">✦</span><span class="ribbon-small">DE PARTE DE</span><strong id="ribbon-sender">Jhonatan</strong></div><div class="calendar-grid" id="calendar-grid" role="group" aria-label="Días del calendario de Adviento"></div></div>
+      <footer class="legend"><span><i class="legend-dot available"></i>Disponible</span><span><i class="legend-dot locked"></i>Aún cerrado</span><span id="opened-count"></span></footer>
+      <button class="text-button back-gifts" id="back-gifts">Volver a mis regalos</button>
+    </section>
+    <section class="screen album-screen" id="album" aria-labelledby="album-title" hidden>
+      <div class="album-hero"><span class="album-heart-large" aria-hidden="true">♥</span><p class="eyebrow">UN RECUERDO POR CADA DÍA</p><h2 id="album-title">Tu álbum de<br><em>diciembre.</em></h2><p class="album-intro">Cada pegatina aparece cuando abres su regalo. ¡Mira cómo se llena poco a poco!</p><p class="album-progress" id="album-progress">0 de 24 pegatinas</p></div>
+      <div class="sticker-grid" id="sticker-grid" role="list" aria-label="24 espacios para pegatinas de Navidad"></div>
+      <button class="primary-button album-back" id="back-from-album">Volver al calendario <span aria-hidden="true">→</span></button>
+    </section>
+    <section class="screen final-screen" id="final" aria-labelledby="final-title" hidden><p class="eyebrow">HASTA EL PRÓXIMO DICIEMBRE</p><h2 id="final-title">Cada recuerdo<br>se queda <em>contigo.</em></h2><p id="final-message"></p><button class="primary-button" id="back-calendar">Volver a ver el calendario <span aria-hidden="true">↗</span></button></section>
+  </main>
+  <dialog id="letter-dialog" aria-labelledby="full-letter-title"><button class="dialog-close" id="close-letter" aria-label="Cerrar carta">×</button><div class="dialog-content full-letter"><p class="eyebrow">CON TODO MI CARIÑO</p><h2 id="full-letter-title"></h2><div id="full-letter-body" class="letter-body"></div><p class="letter-signature" id="full-letter-signature"></p></div></dialog>
+  <dialog id="surprise-dialog" aria-labelledby="surprise-title"><button class="dialog-close" id="close-dialog" aria-label="Cerrar y volver al calendario">×</button><div class="dialog-content"><p class="eyebrow" id="surprise-type"></p><p class="surprise-number" id="surprise-number"></p><h2 id="surprise-title"></h2><div id="surprise-content" class="surprise-content"></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
