@@ -203,7 +203,7 @@
       "content": "Una mañana hecha con cariño y a tu gusto.",
       "interaction": {
         "kind": "ticket",
-        "prompt": "Canjeable por un desayuno preparado por mí. Tú eliges el menú.",
+        "prompt": "Canjeable por un desayuno preparado por mí. Tu me dices que quieres que te lo prepare UwU.",
         "button": "Guardar mi vale",
         "confirmation": "Vale de desayuno guardado 🥐 Dime qué día se te antoja."
       }
@@ -247,9 +247,9 @@
       "content": "Hoy la elección dulce queda completamente en tus manos.",
       "interaction": {
         "kind": "ticket",
-        "prompt": "Canjeable por tu postre favorito, compartido o solo para ti.",
+        "prompt": "Canjeable por algo que quisieras que haga, cualquier cosa.",
         "button": "Guardar mi vale",
-        "confirmation": "Vale dulce guardado 🍓 Tú eliges el postre."
+        "confirmation": "Vale por cualquier cosa 🍓 Tú eliges y me dices."
       }
     },
     {
@@ -281,12 +281,12 @@
         "choices": [
           "Cocinar algo",
           "Salir a explorar",
-          "Quedarnos en casa"
+          "Quedarnos a descansar"
         ],
         "responses": [
-          "Trato hecho: cocinamos algo juntitos. 🍲",
+          "Trato hecho: cocinamos algo juntitos o hacemos aptapi. 🍲",
           "Trato hecho: elegimos un lugar nuevo. 🧭",
-          "Trato hecho: día casero y mucha comodidad. 🏡"
+          "Trato hecho: nos vamos a algun lugar a descansar solo los dos🏡"
         ]
       }
     },
