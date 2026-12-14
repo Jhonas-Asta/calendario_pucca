@@ -293,13 +293,13 @@
     {
       "day": 18,
       "type": "ticket",
-      "title": "Vale por una cita sorpresa",
-      "content": "Yo me encargo de pensar un plan bonito para los dos.",
+      "title": "Vale por una canción",
+      "content": "Prepare una cancion para ti niña preciosa.",
       "interaction": {
         "kind": "ticket",
-        "prompt": "Canjeable por una cita organizada con cariño. Solo dime cuándo tienes tiempo.",
+        "prompt": "canjeable por una canción.",
         "button": "Guardar mi vale",
-        "confirmation": "Vale de cita guardado 💌 La sorpresa corre por mi cuenta."
+        "confirmation": "Vale de canción guardado 💌 Enviame captura de tu vale y te lo mandare 😺."
       }
     },
     {
@@ -311,7 +311,7 @@
         "kind": "reveal",
         "prompt": "Elige una foto nuestra que te haga sonreír.",
         "button": "Revelar mi idea",
-        "reveal": "La guardamos en un álbum y un día la miramos juntos, contando todo otra vez. 📷"
+        "reveal": "La guardamos en un álbum y un día la miramos juntos, contando todo otra vez, me encargare del album. 📷"
       }
     },
     {
@@ -369,13 +369,13 @@
     {
       "day": 23,
       "type": "ticket",
-      "title": "Vale por un paseo elegido por ti",
-      "content": "Tú eliges el lugar y yo voy feliz a tu lado.",
+      "title": "Vale por lo que tu quieras pedirme",
+      "content": "Tú eliges y yo mr hare cargo.",
       "interaction": {
         "kind": "ticket",
-        "prompt": "Canjeable por un paseo sin prisa al lugar que tú quieras.",
+        "prompt": "Canjeable por cualquier cosa que tu digas.",
         "button": "Guardar mi vale",
-        "confirmation": "Vale de paseo guardado 🌲 Tú eliges el destino."
+        "confirmation": "Vale de acceso guardado 🌲 Tú eliges y me lo dices."
       }
     },
     {
